@@ -1,0 +1,42 @@
+[
+  {
+    "supplier_id": "SUP-1001",
+    "name": "Meridian Alloys",
+    "region": "Southeast Asia",
+    "lead_time_days": 30,
+    "reliability_score": 0.75,
+    "cost_index": 1.0,
+    "certifications": ["ISO9001", "AS9100"],
+    "parts_supplied": ["PRT-1001", "PRT-1002"]
+  },
+  {
+    "supplier_id": "SUP-2001",
+    "name": "Andesmetal S.A.",
+    "region": "South America",
+    "lead_time_days": 18,
+    "reliability_score": 0.91,
+    "cost_index": 1.10,
+    "certifications": ["ISO9001", "AS9100"],
+    "parts_supplied": ["PRT-1001"]
+  },
+  {
+    "supplier_id": "SUP-2002",
+    "name": "Baltic Precision Works",
+    "region": "Europe",
+    "lead_time_days": 24,
+    "reliability_score": 0.87,
+    "cost_index": 0.95,
+    "certifications": ["ISO9001"],
+    "parts_supplied": ["PRT-1001"]
+  },
+  {
+    "supplier_id": "SUP-3001",
+    "name": "Highline Fasteners",
+    "region": "North America",
+    "lead_time_days": 12,
+    "reliability_score": 0.93,
+    "cost_index": 1.05,
+    "certifications": ["ISO9001"],
+    "parts_supplied": ["PRT-2001"]
+  }
+]

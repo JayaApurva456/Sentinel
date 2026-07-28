@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "EVT-2001",
+    "supplier_id": "SUP-1001",
+    "event_type": "port_congestion",
+    "severity_raw": 0.68,
+    "reported_at": "2026-07-25T09:15:00Z",
+    "description": "Meridian Alloys' outbound shipment is held at Port of Klang due to severe congestion; a 10-14 day delay is expected before the container is released."
+  },
+  {
+    "event_id": "EVT-2002",
+    "supplier_id": "SUP-3001",
+    "event_type": "price_spike",
+    "severity_raw": 0.22,
+    "reported_at": "2026-07-24T14:00:00Z",
+    "description": "Highline Fasteners raised prices 6% on raw steel fastener stock citing commodity cost increases; no delivery impact reported."
+  },
+  {
+    "event_id": "EVT-2003",
+    "supplier_id": "SUP-2002",
+    "event_type": "labor_action",
+    "severity_raw": 0.35,
+    "reported_at": "2026-07-23T11:30:00Z",
+    "description": "A planned one-day work stoppage at Baltic Precision Works' main facility was resolved without production impact."
+  }
+]

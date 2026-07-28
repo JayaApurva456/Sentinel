@@ -1,0 +1,20 @@
+[
+  {
+    "part_id": "PRT-1001",
+    "name": "Titanium Turbine Housing",
+    "primary_supplier_id": "SUP-1001",
+    "criticality": "high"
+  },
+  {
+    "part_id": "PRT-1002",
+    "name": "Precision Bearing Assembly",
+    "primary_supplier_id": "SUP-1001",
+    "criticality": "medium"
+  },
+  {
+    "part_id": "PRT-2001",
+    "name": "Structural Fastener Kit",
+    "primary_supplier_id": "SUP-3001",
+    "criticality": "low"
+  }
+]
